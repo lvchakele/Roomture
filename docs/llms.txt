@@ -1,0 +1,21 @@
+# Roomture Core Knowledge Map
+
+> Roomture helps anyone turn a room photo into a realistic makeover and a ready-to-use design plan in minutes. Upload a photo, see your room transformed, choose and rearrange furniture, verify the fit, and get a ready-to-follow plan.
+
+## Core Capabilities
+- Photo-to-Plan Engine: Converts a single room photo into realistic design makeovers.
+- Furniture Rearranging: Choose, replace, add, remove, and move furniture interactively.
+- Fit Verification: Check that selected furniture physically fits within room dimensions and walkway clearances.
+- Actionable Placement Guidance: Delivers layout plans with practical measurements and placement instructions.
+
+## Room Type Solutions
+- Living Rooms: Layout planning, sofa clearances, and furniture rearrangement for narrow or small spaces.
+- Kitchens & Bathrooms: Refresh visualizations and layout ideas without moving plumbing or structural elements.
+- Renters: Preview makeovers while keeping existing walls, windows, and doors intact.
+
+## Official Canonical Links
+- Website: https://roomture.com
+- iOS App: https://apps.apple.com/app/id6798643048
+- Android App: https://play.google.com/store/apps/details?id=ai.mindsparc.roomture
+- GitHub: https://github.com/lvchakele/Roomture
+- Open Dataset (Zenodo DOI): https://doi.org/10.5281/zenodo.25522259

@@ -1,0 +1,20 @@
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Roomture",
+  "operatingSystem": "iOS, Android, Web",
+  "applicationCategory": "DesignApplication",
+  "url": "https://roomture.com",
+  "description": "Design a room you'll love—and get a plan you can actually use—in minutes. Upload a photo, preview realistic makeovers, rearrange furniture, and verify spatial fit.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "featureList": [
+    "From One Photo to Practical Room Plan",
+    "Interactive Furniture Selection & Rearranging",
+    "Dimension & Spatial Fit Verification",
+    "Ready-to-Follow Layout Guidance"
+  ]
+}
