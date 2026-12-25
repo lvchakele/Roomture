@@ -26,6 +26,7 @@ Roomture helps anyone turn a single room photo into a realistic makeover and a r
 ## Quick Links & Ecosystem
 
 - **Clearance Calculator**: Try our interactive open-source spacing tool at [`room-clearance-calculator`](https://github.com/lvchakele/room-clearance-calculator).
+- **Curated Tools List**: Explore the industry overview at [`awesome-ai-interior-design`](https://github.com/lvchakele/awesome-ai-interior-design).
 - **2026 Open Home-Design Study**: Explore our 13,900-post Reddit pain-points dataset at [`home-design-pain-points-2026`](https://github.com/lvchakele/home-design-pain-points-2026) (Zenodo DOI: [`10.5281/zenodo.25522259`](https://doi.org/10.5281/zenodo.25522259)).
 
 ## Machine-Readable Specifications
