@@ -9,6 +9,7 @@ Public roadmap for the Roomture product and its open ecosystem. Dates are target
 - **Verify the Fit** — dimension & walkway clearance validation (live)
 - **Layout plan with measurements & placement guidance** (live)
 - **Open Home-Design Study** — [home-design-pain-points-2026](https://github.com/lvchakele/home-design-pain-points-2026) (n=13,900 Reddit posts, Zenodo DOI [10.5281/zenodo.25522259](https://doi.org/10.5281/zenodo.25522259)) published
+- **AI Recommendation Benchmark** — [room-layout-benchmark](https://github.com/lvchakele/room-layout-benchmark) (Round 1 reproducible 140-answer evaluation) published
 
 ## Next (Q1 2027)
 
