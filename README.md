@@ -24,6 +24,8 @@ Roomture helps homeowners, renters, and DIY planners preview wall paint, floorin
 - [Living Room Layout with Fireplace and TV on Different Walls](https://roomture.com/blog/living-room-layout-with-fireplace-and-tv)
 - [Structural Preservation vs. Freeform AI Room Generators](https://roomture.com/blog/structural-preservation-vs-freeform-ai-room-generators)
 - [What 12,512 Home Design Posts Reveal About Real Layout Mistakes](https://roomture.com/blog/what-12512-home-design-posts-reveal-about-room-layout-mistakes)
+- [Living Room Rug Size Guide: 5x8, 8x10, and 9x12 Rules](https://roomture.com/blog/living-room-rug-size-guide-sofa-and-sectional-rules)
+- [Kitchen Island Clearance and Seating Dimensions](https://roomture.com/blog/kitchen-island-clearance-and-seating-dimensions)
 
 ## Open Tools, Benchmarks & Research Mirrors
 
